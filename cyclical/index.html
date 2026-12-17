@@ -1,0 +1,131 @@
+---
+layout: default
+title: Crater Tools · Cyclical
+app: cyclical
+---
+<div class="container px-4 py-lg-5 my-4">
+    <div class="row justify-content-center">
+        <div class="col-12 col-xl-10 mb-5">
+            <div class="rounded-4 py-4">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                        <picture>
+                            <source srcset="/assets/img/content.dark-cyclical-app-logo-1024@1x.png"
+                                    media="(prefers-color-scheme: dark)">
+                            <img src="/assets/img/content.light-cyclical-app-logo-1024@1x.png"
+                                 alt="Cyclical app icon"
+                                 class="bg-body border border-1 border-light-subtle rounded-4 mb-3"
+                                 style="width: 64px; height: 64px;">
+                         </picture>
+                        <h1 class="display-4 fw-bold mb-2">{{ site.data.apps[page.app].name }}</h1>
+                        <p class="text-body-secondary lead">{{ site.data.apps[page.app].description }}</p>
+                        <a href="{{ site.data.apps[page.app].app_store_url }}" class="btn btn-primary rounded-pill px-3 mb-4">&#63743; Free Download</a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <picture>
+                            <source srcset="/assets/img/content.dark-cyclical-app-highlight-full-w450h920@3x.png"
+                                    media="(prefers-color-scheme: dark)">
+                            <img src="/assets/img/content.light-cyclical-app-highlight-full-w450h920@3x.png"
+                                 alt="iPhone, screen showing the renewal list of the Cyclical app"
+                                 class="img-fluid"
+                                 style="max-width: 280px">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-xl-10 mb-5">
+            <div class="row align-items-center">
+                <div class="col text-center">
+                    <h2 class="display-6 fw-bold mb-5">Features</h2>
+                </div>
+            </div>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-2 g-3 g-lg-4">
+                {% for feature in site.data.apps[page.app].features %}
+                    {% include feature-card.html icon=feature.icon title=feature.title description=feature.description %}
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="col-12 col-xl-10 mb-5">
+            <div class="row align-items-center">
+                <div class="col text-center">
+                    <h2 class="display-6 fw-bold mb-5">Screenshots</h2>
+                </div>
+            </div>
+            <div class="bg-body-tertiary rounded-4 px-5 py-4">
+                <div class="row align-items-center">
+                    <div class="col text-center">
+                        <picture>
+                            <source srcset="/assets/img/content.dark-cyclical-app-slide-w1920h1080@2x.png"
+                                    media="(prefers-color-scheme: dark)">
+                            <img src="/assets/img/content.light-cyclical-app-slide-w1920h1080@2x.png"
+                                 alt="Cyclical app screenshots"
+                                 class="img-fluid rounded-3">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-xl-10 mb-5">
+            <div class="row align-items-center">
+                <div class="col text-center">
+                    <h2 class="display-6 fw-bold mb-5">App Information</h2>
+                </div>
+            </div>
+            {% include info-card.html app=page.app %}
+        </div>
+
+        <div class="col-12 col-xl-10 mb-5">
+            <div class="row align-items-center">
+                <div class="col text-center">
+                    <h2 class="display-6 fw-bold mb-5">Resources</h2>
+                </div>
+            </div>
+            <div class="row row-cols-1 row-cols-lg-3 g-3 g-lg-4">
+                <div class="col">
+                    <div class="card h-100 p-2 p-lg-3 rounded-4 bg-body-tertiary border-0">
+                        <div class="card-body">
+                            <i class="ph ph-lifebuoy fs-2 text-style-primary"></i>
+                            <h3 class="card-title fw-bold">Help Center</h3>
+                            <p class="card-text fs-6 text-body-secondary">Need a hand with anything? We are here to help.</p>
+                            <a href="/cyclical/help" class="card-link link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">Get Help</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 p-2 p-lg-3 rounded-4 bg-body-tertiary border-0">
+                        <div class="card-body">
+                            <i class="ph ph-scroll fs-2 text-style-primary"></i>
+                            <h3 class="card-title fw-bold">Terms of Service</h3>
+                            <p class="card-text fs-6 text-body-secondary">Cyclical is covered by Apple’s standard license agreement.</p>
+                            <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" class="card-link link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 p-2 p-lg-3 rounded-4 bg-body-tertiary border-0">
+                        <div class="card-body">
+                            <i class="ph ph-lock-simple fs-2 text-style-primary"></i>
+                            <h3 class="card-title fw-bold">Privacy Policy</h3>
+                            <p class="card-text fs-6 text-body-secondary">Cyclical does not track you or collect your personal data.</p>
+                            <a href="/cyclical/privacy-policy" class="card-link link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-xl-10 mt-5">
+            <div class="row align-items-center">
+                <div class="col text-center">
+                    <h2 class="display-6 fw-bold mb-3">Getting Started</h2>
+                    <p class="lead text-body-secondary mb-4">Download {{ site.data.apps[page.app].name }} on the App Store for free to get started today.</p>
+                    <a href="{{ site.data.apps[page.app].app_store_url }}" class="btn btn-primary rounded-pill px-4">&#63743; Free Download</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
