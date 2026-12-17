@@ -101,6 +101,12 @@ cyclical:
   - question: "How can I set a renewal to repeat?"
     answer: "In the renewal&rsquo;s form, set &ldquo;Repeat&rdquo; to &ldquo;Monthly&rdquo; or &ldquo;Yearly.&rdquo; Under &ldquo;End Repeat,&rdquo; choose &ldquo;Never&rdquo; to keep repeating, or &ldquo;After&rdquo; to stop after a set number of renewals."
 
+  - question: "What time are reminders sent?"
+    answer: "Reminders are sent at 9 AM in your current time zone, on the day you choose before a renewal&rsquo;s end date."
+
+  - question: "Can a renewal have more than one reminder?"
+    answer: "No, each renewal has one reminder. For a repeating renewal, the reminder is sent before each renewal. For more reminders, choose &ldquo;Add to Calendar&rdquo; from the &ldquo;Share&rdquo; menu and set alerts for the event."
+
   - question: "Why didn&rsquo;t I get a reminder?"
     answer: "Make sure notifications for Cyclical are turned on in the Settings app under Notifications. Cyclical schedules your soonest reminders and refreshes them daily in the background. If Background App Refresh is off or Low Power Mode is on, open Cyclical from time to time to keep later reminders scheduled."
 
