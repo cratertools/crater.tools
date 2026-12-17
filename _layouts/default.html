@@ -22,16 +22,16 @@
         <meta property="og:type" content="website">
         <meta property="og:url" content="{{ page.url | absolute_url }}">
         <meta property="og:image" content="{{ '/assets/img/content.light-' | append: page.app | append: '-app-slide-w1920h1080@2x.png' | absolute_url }}">
-        <meta property="og:image:width" content="1920">
-        <meta property="og:image:height" content="1080">
+        <meta property="og:image:width" content="3840">
+        <meta property="og:image:height" content="2160">
     {% else %}
         <meta property="og:title" content="{{ page.title | default: site.title }}">
         <meta property="og:description" content="{{ page.description | default: site.description }}">
         <meta property="og:type" content="website">
         <meta property="og:url" content="{{ page.url | absolute_url }}">
-        <meta property="og:image" content="{{ '/assets/img/content.light-calmetric-app-highlight-cropped-w450h500@3x.png' | absolute_url }}">
-        <meta property="og:image:width" content="450">
-        <meta property="og:image:height" content="500">
+        <meta property="og:image" content="{{ '/assets/img/content.light-calmetric-app-highlight-cropped-w450h520@3x.png' | absolute_url }}">
+        <meta property="og:image:width" content="1350">
+        <meta property="og:image:height" content="1560">
     {% endif %}
 
     {% include resources.html %}
