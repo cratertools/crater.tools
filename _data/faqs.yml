@@ -96,3 +96,28 @@ codifier:
 
   - question: "Does Codifier require internet access?"
     answer: "No, Codifier works completely offline. Internet access is only needed for app updates through the App Store."
+
+cyclical:
+  - question: "How can I set a renewal to repeat?"
+    answer: "In the renewal&rsquo;s form, set &ldquo;Repeat&rdquo; to &ldquo;Monthly&rdquo; or &ldquo;Yearly.&rdquo; Under &ldquo;End Repeat,&rdquo; choose &ldquo;Never&rdquo; to keep repeating, or &ldquo;After&rdquo; to stop after a set number of renewals."
+
+  - question: "Why didn&rsquo;t I get a reminder?"
+    answer: "Make sure notifications for Cyclical are turned on in the Settings app under Notifications. Cyclical schedules your soonest reminders and refreshes them daily in the background. If Background App Refresh is off or Low Power Mode is on, open Cyclical from time to time to keep later reminders scheduled."
+
+  - question: "How does iCloud sync work?"
+    answer: "Cyclical syncs renewals across iPhone and iPad through your private iCloud account. Sign in with the same Apple Account on each device and make sure iCloud is turned on for Cyclical. Otherwise, renewals stay on your device and sync once you sign in."
+
+  - question: "Where are my renewals stored?"
+    answer: "Renewals are stored on your device and, with iCloud turned on, in your private iCloud account. We can&rsquo;t access them, and they&rsquo;re never shared with third parties."
+
+  - question: "Is there a limit to how many renewals I can add?"
+    answer: "No, you can add as many renewals as you need."
+
+  - question: "Can I add a renewal to my calendar?"
+    answer: "Yes. Open a renewal, tap &ldquo;Share,&rdquo; and choose &ldquo;Add to Calendar.&rdquo; A recurring renewal is added as a repeating event. Cyclical only adds events you create &mdash; it never reads your existing calendar."
+
+  - question: "Do I need an account to use Cyclical?"
+    answer: "No, Cyclical does not require an account. iCloud sync uses the Apple Account you&rsquo;re already signed in with."
+
+  - question: "Does Cyclical require internet access?"
+    answer: "No, Cyclical works offline. Internet access is only needed to sync renewals through iCloud and for app updates through the App Store."
