@@ -4,7 +4,7 @@ layout: default
 
 <div class="container px-4">
     <div class="row justify-content-center">
-        <div class="col-12 col-xl-10 mx-auto text-center">
+        <div class="col-12 text-center">
             <div class="py-5">
                 <h1 class="display-2 fw-bold mb-4">Functional by Design</h1>
                 <p class="lead text-body-secondary">
@@ -14,9 +14,9 @@ layout: default
 
             {% for app in site.data.apps %}
                 {% assign app_key = app[0] %}
-                <div class="bg-body-tertiary rounded-4 px-5 pt-4 mb-4">
-                    <div class="row align-items-center gx-5">
-                        <div class="col-md-7 text-center text-md-start mb-2 mb-md-0">
+                <div class="bg-body-tertiary rounded-4 px-5 pt-5 mb-4">
+                    <div class="row align-items-center justify-content-center gx-5 pt-md-4">
+                        <div class="col-md-7 col-xxl-6 text-center text-md-start mb-2 mb-md-0">
                             <picture>
                                 <source srcset="/assets/img/content.dark-{{ app_key }}-app-logo-1024@1x.png"
                                     media="(prefers-color-scheme: dark)">
@@ -28,7 +28,7 @@ layout: default
                             <p class="text-body-secondary">{{ app[1].tagline }}</p>
                             <a href="/{{ app_key }}" class="btn btn-primary rounded-pill px-3 mb-4">Learn more</a>
                         </div>
-                        <div class="col-md-5 text-end{% cycle ' order-md-first', '' %}">
+                        <div class="col-md-5 col-xxl-4 text-end{% cycle ' order-md-first', '' %}">
                             <picture>
                                 <source srcset="/assets/img/content.dark-{{ app_key }}-app-highlight-cropped-w450h520@3x.png"
                                     media="(prefers-color-scheme: dark)">
