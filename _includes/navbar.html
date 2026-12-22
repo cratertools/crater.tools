@@ -26,6 +26,15 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item fw-bold">
+                    <a href="/cyclical" class="nav-link me-3 d-flex align-items-center{% if page.app == 'cyclical' %} active{% endif %}">
+                        <picture style="line-height: 0;">
+                            <source srcset="/assets/img/content.dark-cyclical-app-logo-1024@1x.png" media="(prefers-color-scheme: dark)">
+                            <img src="/assets/img/content.light-cyclical-app-logo-1024@1x.png" alt="" class="border border-light-subtle rounded me-2" style="width: 24px; height: 24px;">
+                        </picture>
+                        Cyclical
+                    </a>
+                </li>
+                <li class="nav-item fw-bold">
                     <a href="/calmetric" class="nav-link me-3 d-flex align-items-center{% if page.app == 'calmetric' %} active{% endif %}">
                         <picture style="line-height: 0;">
                             <source srcset="/assets/img/content.dark-calmetric-app-logo-1024@1x.png" media="(prefers-color-scheme: dark)">
