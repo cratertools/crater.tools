@@ -1,6 +1,6 @@
 calmetric:
     name: "Calmetric"
-    app_id: "6744656593"
+    app_store_id: "6744656593"
     app_store_url: "https://apps.apple.com/app/id6744656593"
     description: "Calmetric helps you gain practical insights into the calendar year. Track the year&rsquo;s progress, explore different timeframes, and make more informed planning decisions."
     info:
@@ -28,7 +28,7 @@ calmetric:
 
 conversions:
     name: "Conversions"
-    app_id: "6741049598"
+    app_store_id: "6741049598"
     app_store_url: "https://apps.apple.com/app/id6741049598"
     description: "Conversions helps you convert different units of measurement. Easily convert to and from any unit, look up conversion formulas, and save favorites for quick access."
     info:
@@ -62,7 +62,7 @@ conversions:
 
 codifier:
     name: "Codifier"
-    app_id: "6737922796"
+    app_store_id: "6737922796"
     app_store_url: "https://apps.apple.com/app/id6737922796"
     description: "Codifier helps you accurately spell out important information using codewords. Choose from a range of spelling alphabets, save your favorites for quick access, and hear the correct pronunciation for each codeword."
     info:
@@ -90,7 +90,7 @@ codifier:
 
 cyclical:
     name: "Cyclical"
-    app_id: "6816516383"
+    app_store_id: "6816516383"
     app_store_url: "https://apps.apple.com/app/id6816516383"
     description: "Cyclical helps you keep track of renewal dates, from passports and credit cards to subscriptions and car registrations. See how long is left until each renewal and get reminders ahead of time."
     info:
