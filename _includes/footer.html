@@ -1,13 +1,48 @@
 <footer class="py-4 mt-5">
-    <div class="container">
+    <div class="container px-4">
+        <div class="border-top mb-5"></div>
+
+        <div class="row gy-4 mb-5">
+            <div class="col-12 col-lg-6">
+                <a href="/" class="d-inline-flex align-items-center fs-5 fw-bold text-body text-decoration-none mb-2">
+                    {% include logo.html %}
+                    Crater Tools
+                </a>
+                <p class="text-body-secondary">Simple, native iOS apps designed for pure utility.</p>
+            </div>
+
+            <nav class="col-6 col-md-4 col-lg-2" aria-labelledby="footer-apps">
+                <h2 id="footer-apps" class="fs-5 lh-base fw-bold mb-2">Apps</h2>
+                <ul class="list-unstyled vstack gap-2 mb-0">
+                    {% for app in site.data.apps %}
+                        <li><a href="/{{ app[0] }}" class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover">{{ app[1].name }}</a></li>
+                    {% endfor %}
+                </ul>
+            </nav>
+
+            <nav class="col-6 col-md-4 col-lg-2" aria-labelledby="footer-support">
+                <h2 id="footer-support" class="fs-5 lh-base fw-bold mb-2">Support</h2>
+                <ul class="list-unstyled vstack gap-2 mb-0">
+                    <li><a href="mailto:hello@crater.tools" class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover">Contact</a></li>
+                    <li><a href="/privacy-policy" class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover">Privacy Policy</a></li>
+                </ul>
+            </nav>
+
+            <nav class="col-6 col-md-4 col-lg-2" aria-labelledby="footer-about">
+                <h2 id="footer-about" class="fs-5 lh-base fw-bold mb-2">About</h2>
+                <ul class="list-unstyled vstack gap-2 mb-0">
+                    <li><a href="https://piotrbakker.com/about" target="_blank" class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover">Developer</a></li>
+                    <li><a href="https://apps.apple.com/developer/piotr-bakker/id1741809059" target="_blank" class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover">App Store</a></li>
+                    <li><a href="https://github.com/piotrbakker" target="_blank" class="link-secondary link-underline-opacity-0 link-underline-opacity-75-hover">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+
         <div class="row">
             <div class="col text-center mb-3 mb-md-0">
-                <div class="border-top my-3"></div>
+                <div class="border-top mb-3"></div>
                 <p class="small text-body-secondary mb-2">
-                    Site built in San Francisco by <a href="https://piotrbakker.com" target="_blank" class="link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">Piotr Bakker</a> using Jekyll & Bootstrap. Featuring <a href="https://phosphoricons.com" target="_blank" class="link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">Phosphor Icons</a>. Hosted on GitHub.
-                </p>
-                <p class="small text-body-secondary mb-0">
-                    &copy; 2025&ndash;2026 Piotr Bakker. All rights reserved.
+                    &copy; 2025&ndash;2026 Piotr Bakker
                 </p>
             </div>
         </div>
