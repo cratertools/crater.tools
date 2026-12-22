@@ -2,6 +2,7 @@ cyclical:
     name: "Cyclical"
     app_store_id: "6816516383"
     app_store_url: "https://apps.apple.com/app/id6816516383"
+    tagline: "Keep track of renewal dates."
     description: "Cyclical helps you keep track of renewal dates, from passports and credit cards to subscriptions and car registrations. See how long is left until each renewal and get reminders ahead of time."
     info:
         platform: "iPhone, iPad"
@@ -30,6 +31,7 @@ calmetric:
     name: "Calmetric"
     app_store_id: "6744656593"
     app_store_url: "https://apps.apple.com/app/id6744656593"
+    tagline: "Gain insights into the calendar year."
     description: "Calmetric helps you gain practical insights into the calendar year. Track the year&rsquo;s progress, explore different timeframes, and make more informed planning decisions."
     info:
         platform: "iOS"
@@ -58,6 +60,7 @@ conversions:
     name: "Conversions"
     app_store_id: "6741049598"
     app_store_url: "https://apps.apple.com/app/id6741049598"
+    tagline: "Convert units of temperature, length, weight, and more."
     description: "Conversions helps you convert different units of measurement. Easily convert to and from any unit, look up conversion formulas, and save favorites for quick access."
     info:
         platform: "iOS"
@@ -92,6 +95,7 @@ codifier:
     name: "Codifier"
     app_store_id: "6737922796"
     app_store_url: "https://apps.apple.com/app/id6737922796"
+    tagline: "Spell out important details using codewords."
     description: "Codifier helps you accurately spell out important information using codewords. Choose from a range of spelling alphabets, save your favorites for quick access, and hear the correct pronunciation for each codeword."
     info:
         platform: "iOS"
