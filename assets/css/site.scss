@@ -1,0 +1,32 @@
+---
+---
+
+// Side padding matches the Bootstrap cards on the same page.
+.faq-list {
+    padding: 0.5rem 1.5rem;
+
+    @media (min-width: 992px) {
+        padding: 1rem 2rem;
+    }
+}
+
+.faq-item + .faq-item {
+    border-top: 1px solid var(--bs-border-color);
+}
+
+// Hides the default disclosure triangle in older Safari versions.
+.faq-question::-webkit-details-marker {
+    display: none;
+}
+
+.faq-chevron {
+    transition: transform 0.25s ease;
+
+    .faq-item[open] & {
+        transform: rotate(180deg);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+    }
+}

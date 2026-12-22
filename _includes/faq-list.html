@@ -1,0 +1,11 @@
+<div class="faq-list bg-body-tertiary rounded-4">
+    {% for faq in site.data.faqs[include.app] %}
+        <details class="faq-item" name="faq">
+            <summary class="faq-question d-flex align-items-center justify-content-between gap-4 py-4">
+                <h3 class="fs-5 fw-semibold mb-0">{{ faq.question }}</h3>
+                <i class="ph-bold ph-caret-down faq-chevron flex-shrink-0 text-body-secondary" aria-hidden="true"></i>
+            </summary>
+            <p class="col-lg-9 text-body-secondary mb-0 pb-4 pe-5">{{ faq.answer }}</p>
+        </details>
+    {% endfor %}
+</div>
