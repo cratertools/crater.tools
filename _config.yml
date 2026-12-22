@@ -11,6 +11,9 @@ github:
 
 markdown: kramdown
 
+plugins:
+  - jekyll-redirect-from
+
 exclude:
   - Gemfile
   - Gemfile.lock
