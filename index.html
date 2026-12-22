@@ -33,7 +33,9 @@ layout: default
                                 <source srcset="/assets/img/content.dark-{{ app_key }}-app-highlight-cropped-w450h520@3x.png"
                                     media="(prefers-color-scheme: dark)">
                                 <img src="/assets/img/content.light-{{ app_key }}-app-highlight-cropped-w450h520@3x.png"
-                                    alt="iPhone, top part of screen showing the {{ app[1].name }} app" class="img-fluid">
+                                    alt="iPhone, top part of screen showing the {{ app[1].name }} app" class="img-fluid"
+                                    width="1350" height="1560"
+                                    {% unless forloop.first %}loading="lazy"{% endunless %}>
                             </picture>
                         </div>
                     </div>
