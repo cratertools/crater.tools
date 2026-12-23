@@ -30,3 +30,12 @@
         transition: none;
     }
 }
+
+.support-app-card {
+    background-color: var(--bs-tertiary-bg);
+    transition: background-color 0.15s ease;
+
+    &:hover {
+        background-color: var(--bs-secondary-bg);
+    }
+}

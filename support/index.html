@@ -1,0 +1,61 @@
+---
+layout: default
+title: Crater Tools &middot; Support
+---
+<div class="container px-4 py-lg-5 my-4">
+    <div class="row justify-content-center">
+        <div class="col-12 col-xl-10 mb-5">
+            <nav aria-label="Breadcrumb">
+                <ol class="breadcrumb mb-4">
+                    <li class="breadcrumb-item"><a href="/" class="link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">Crater Tools</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Support</li>
+                </ol>
+            </nav>
+            <h1 class="display-4 fw-bold mb-2">Support</h1>
+            <p class="lead text-body-secondary mb-0">
+                Need a hand with anything? We are here to help.
+            </p>
+        </div>
+
+        <section class="col-12 col-xl-10 mb-5" aria-labelledby="apps-heading">
+            <h2 id="apps-heading" class="display-6 fw-bold mb-5">Apps</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-3 g-lg-4">
+                {% for app in site.data.apps %}
+                    {% assign app_key = app[0] %}
+                    <div class="col">
+                        <div class="support-app-card card h-100 p-2 p-lg-3 rounded-4 border-0">
+                            <div class="card-body">
+                                <picture>
+                                    <source srcset="/assets/img/content.dark-{{ app_key }}-app-logo-1024@1x.png" media="(prefers-color-scheme: dark)">
+                                    <img src="/assets/img/content.light-{{ app_key }}-app-logo-1024@1x.png" alt="" class="bg-body border border-light-subtle mb-3" style="width: 48px; height: 48px; border-radius: 12px;">
+                                </picture>
+                                <h3 class="card-title fw-bold">{{ app[1].name }}</h3>
+                                <p class="card-text fs-6 text-body-secondary">{{ app[1].tagline }}</p>
+                                <a href="/support/{{ app_key }}" class="card-link stretched-link link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">View Guide<span class="visually-hidden"> for {{ app[1].name }}</span><i class="ph-bold ph-arrow-right d-inline-block align-middle ms-2" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <section class="col-12 col-xl-10 mb-5" aria-labelledby="support-heading">
+            <h2 id="support-heading" class="display-6 fw-bold mb-5">Still need help?</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-3 g-lg-4">
+                <div class="col">
+                    {% include contact-card.html %}
+                </div>
+                <div class="col">
+                    <div class="card h-100 p-2 p-lg-3 rounded-4 bg-body-tertiary border-0">
+                        <div class="card-body">
+                            <i class="ph ph-lock-simple fs-2" aria-hidden="true"></i>
+                            <h3 class="card-title fw-bold">Privacy Policy</h3>
+                            <p class="card-text fs-6 text-body-secondary">Crater Tools apps do not track you or collect your personal data.</p>
+                            <a href="/privacy-policy" class="card-link link-body-emphasis link-offset-2 link-underline-opacity-25 link-underline-opacity-75-hover">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
