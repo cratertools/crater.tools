@@ -49,7 +49,7 @@ calmetric:
     answer: "Yes. In the Today tab, pick a custom date and tap the counter to switch between days and weeks. In the Planner, tap the Progress row to do the same."
 
   - question: "How can I see more detail for a specific time period?"
-    answer: "In the Today tab, select any period card to open a detailed view with a progress chart, a full breakdown of its metrics, and a share option."
+    answer: "In the Today tab, tap any chart to open a detailed view with a progress chart, a full breakdown of its metrics, and a share option."
 
   - question: "Can I view metrics for a date other than today?"
     answer: "Yes. Tap the calendar button in the Today tab to pick any date and preview the year’s progress for that day. Tap the revert button or choose today&rsquo;s date to return to the current date."
