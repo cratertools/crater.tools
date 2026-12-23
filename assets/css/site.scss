@@ -39,3 +39,34 @@
         background-color: var(--bs-secondary-bg);
     }
 }
+
+// Side padding matches the FAQ list on the same page.
+.quick-start {
+    padding: 1.5rem;
+
+    @media (min-width: 992px) {
+        padding: 2rem;
+    }
+
+    > * {
+        max-width: 44rem;
+    }
+
+    > :first-child {
+        margin-top: 0;
+    }
+
+    > :last-child {
+        margin-bottom: 0;
+    }
+
+    h3 {
+        margin: 2rem 0 0.75rem;
+        font-size: 1.25rem;
+        font-weight: 600;
+    }
+
+    li + li {
+        margin-top: 0.5rem;
+    }
+}

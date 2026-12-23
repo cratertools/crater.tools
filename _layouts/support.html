@@ -2,6 +2,7 @@
 layout: default
 ---
 {% assign app_name = site.data.apps[page.app].name %}
+{% assign quick_start = content | strip %}
 <div class="container px-4 py-lg-5 my-4">
     <div class="row justify-content-center">
         <div class="col-12 col-xl-10 mb-5">
@@ -12,11 +13,20 @@ layout: default
                     <li class="breadcrumb-item active" aria-current="page">{{ app_name }}</li>
                 </ol>
             </nav>
-            <h1 class="display-4 fw-bold mb-2">{{ app_name }} Support</h1>
+            <h1 class="display-4 fw-bold mb-2">{{ app_name }} Guide</h1>
             <p class="lead text-body-secondary mb-0">
                 Learn the basics and find answers to common questions.
             </p>
         </div>
+
+        {% if quick_start != "" %}
+            <section class="col-12 col-xl-10 mb-5" aria-labelledby="quick-start-heading">
+                <h2 id="quick-start-heading" class="display-6 fw-bold mb-5">Quick Start</h2>
+                <div class="quick-start bg-body-tertiary rounded-4">
+                    {{ quick_start }}
+                </div>
+            </section>
+        {% endif %}
 
         <section class="col-12 col-xl-10 mb-5" aria-labelledby="faq-heading">
             <h2 id="faq-heading" class="display-6 fw-bold mb-5">Frequently Asked Questions</h2>
@@ -24,7 +34,7 @@ layout: default
         </section>
 
         <section class="col-12 col-xl-10 mb-5" aria-labelledby="support-heading">
-            <h2 id="support-heading" class="display-6 fw-bold mb-5">Still need help?</h2>
+            <h2 id="support-heading" class="display-6 fw-bold mb-5">Still Need Help?</h2>
             <div class="row row-cols-1 row-cols-md-2 g-3 g-lg-4">
                 <div class="col">
                     {% include contact-card.html %}
