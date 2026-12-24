@@ -1,135 +1,162 @@
 conversions:
-  - question: "Is there a digit limit?"
-    answer: "Yes, there is a limit of 15 significant digits total (combined digits before and after the decimal point) to ensure calculation accuracy."
+  - heading: "General"
+    questions:
+      - question: "Do I need an account to use Conversions?"
+        answer: "No, Conversions does not require an account."
+        
+      - question: "Does Conversions require internet access?"
+        answer: "No, Conversions works completely offline. Internet access is only needed for app updates through the App Store."
 
-  - question: "How does rounding work?"
-    answer: "When the &ldquo;Round Results&rdquo; option is enabled, Conversions uses arithmetic rounding to round numbers to the nearest whole number."
+      - question: "How can I share my conversions?"
+        answer: "You can share your conversions via text or email using the Share options in the toolbar menu."
+        
+  - heading: "Numbers and Precision"
+    questions:
+      - question: "Is there a digit limit?"
+        answer: "Yes, there is a limit of 15 significant digits total (combined digits before and after the decimal point) to ensure calculation accuracy."
 
-  - question: "How does Conversions handle very large numbers?"
-    answer: "Conversion results are displayed in full without any decimal places when they&rsquo;re whole numbers, and with up to 12 decimal places when they include a fractional part."
+      - question: "How does rounding work?"
+        answer: "When the &ldquo;Round Results&rdquo; option is enabled, Conversions uses arithmetic rounding to round numbers to the nearest whole number."
 
-  - question: "How does Conversions handle very small numbers?"
-    answer: "Conversions shows up to 12 decimal places for precise results. For numbers smaller than 0.0000000001 Conversions returns &ldquo;&asymp; 0&rdquo; (approximately zero) to indicate that the actual number is very small but non-zero."
+      - question: "How does Conversions handle very large numbers?"
+        answer: "Conversion results are displayed in full without any decimal places when they&rsquo;re whole numbers, and with up to 12 decimal places when they include a fractional part."
 
-  - question: "Can I use scientific notation?"
-    answer: "Scientific notation is recognized for numbers up to 15 significant digits (for example 1.23E+14). You can paste it in or use a hardware keyboard for input."
+      - question: "How does Conversions handle very small numbers?"
+        answer: "Conversions shows up to 12 decimal places for precise results. For numbers smaller than 0.0000000001 Conversions returns &ldquo;&asymp; 0&rdquo; (approximately zero) to indicate that the actual number is very small but non-zero."
 
-  - question: "What gets saved to History?"
-    answer: "Conversions are recorded automatically whenever you make any changes to your conversions and leave the Convert screen. Favoriting a conversion records it right away."
+      - question: "Can I use scientific notation?"
+        answer: "Scientific notation is recognized for numbers up to 15 significant digits (for example 1.23E+14). You can paste it in or use a hardware keyboard for input."
 
-  - question: "Where are my Favorites and History stored?"
-    answer: "Both are stored locally on your device and never sent to any server. They aren&rsquo;t synced between devices, and they&rsquo;re removed if you delete the app."
+  - heading: "Favorites and History"
+    questions:
+      - question: "What gets saved to History?"
+        answer: "Conversions are recorded automatically whenever you make any changes to your conversions and leave the Convert screen. Favoriting a conversion records it right away."
 
-  - question: "How many conversions can be saved?"
-    answer: "You can save up to 25 favorites. History holds your 100 most recent conversions, and once it&rsquo;s full the oldest entries get replaced with new ones. Favorites are exempt and don&rsquo;t count toward the History limit."
+      - question: "Where are my Favorites and History stored?"
+        answer: "Both are stored locally on your device and never sent to any server. They aren&rsquo;t synced between devices, and they&rsquo;re removed if you delete the app."
 
-  - question: "How can I share my conversions?"
-    answer: "You can share your conversions via text or email using the Share options in the toolbar menu."
-
-  - question: "Do I need an account to use Conversions?"
-    answer: "No, Conversions does not require an account."
-
-  - question: "Does Conversions require internet access?"
-    answer: "No, Conversions works completely offline. Internet access is only needed for app updates through the App Store."
+      - question: "How many conversions can be saved?"
+        answer: "You can save up to 25 favorites. History holds your 100 most recent conversions, and once it&rsquo;s full the oldest entries get replaced with new ones. Favorites are exempt and don&rsquo;t count toward the History limit."
 
 calmetric:
-  - question: "How does Calmetric count days in a date range?"
-    answer: "When counting days in a date range, Calmetric uses inclusive counting, meaning both the start and end dates are included in the total."
+  - heading: "General"
+    questions:
+      - question: "Do I need an account to use Calmetric?"
+        answer: "No, Calmetric does not require an account."
 
-  - question: "What&rsquo;s the difference between &ldquo;day&rdquo; and &ldquo;night&rdquo; counts?"
-    answer: "Day count is the total number of calendar days including both start and end dates. Night count is the number of overnight stays, which is always one fewer than the number of days."
+      - question: "Does Calmetric require internet access?"
+        answer: "No, Calmetric works completely offline. Internet access is only needed for app updates through the App Store."
+        
+      - question: "Can I add a date range to my calendar?"
+        answer: "Yes. In the Planner, open the Options menu in the toolbar and choose &ldquo;Add to Calendar&rdquo; to save your selected date range as an all-day event. Calmetric only adds events you create &mdash; it never reads your existing calendar."
 
-  - question: "How does Calmetric count weekends?"
-    answer: "A weekend is a complete Saturday and Sunday pair, so a count like &ldquo;Weekends left&rdquo; includes only full weekends. Saturdays or Sundays at the edge of a range aren&rsquo;t included in the count."
+      - question: "Can I share metrics from the app?"
+        answer: "Yes, you can share the metrics for any given date or date range via text or email using the Share options in the toolbar menu."
 
-  - question: "How can I see the distribution of specific weekdays?"
-    answer: "In the Planner, open the Options menu in the toolbar and choose &ldquo;Show&hellip;&rdquo; &rarr; &ldquo;Weekday Distribution&rdquo; to see how many Mondays, Tuesdays, etc. fall in your selected date range."
 
-  - question: "How can I adjust a date range by nights or weeks instead of days?"
-    answer: "In the Planner, open the Options menu in the toolbar and choose nights or weeks from the &ldquo;Iterate by&rdquo; menu."
+  - heading: "How Counting Works"
+    questions:
+      - question: "How does Calmetric count days in a date range?"
+        answer: "When counting days in a date range, Calmetric uses inclusive counting, meaning both the start and end dates are included in the total."
 
-  - question: "Can I see progress counts in weeks instead of days?"
-    answer: "Yes. In the Today tab, pick a custom date and tap the counter to switch between days and weeks. In the Planner, tap the Progress row to do the same."
+      - question: "What&rsquo;s the difference between &ldquo;day&rdquo; and &ldquo;night&rdquo; counts?"
+        answer: "Day count is the total number of calendar days including both start and end dates. Night count is the number of overnight stays, which is always one fewer than the number of days."
 
-  - question: "How can I see more detail for a specific time period?"
-    answer: "In the Today tab, tap any chart to open a detailed view with a progress chart, a full breakdown of its metrics, and a share option."
+      - question: "How does Calmetric count weekends?"
+        answer: "A weekend is a complete Saturday and Sunday pair, so a count like &ldquo;Weekends left&rdquo; includes only full weekends. Saturdays or Sundays at the edge of a range aren&rsquo;t included in the count."
 
-  - question: "Can I view metrics for a date other than today?"
-    answer: "Yes. Tap the calendar button in the Today tab to pick any date and preview the year’s progress for that day. Tap the revert button or choose today&rsquo;s date to return to the current date."
+  - heading: "Exploring Dates"
+    questions:
+      - question: "How can I see the distribution of specific weekdays?"
+        answer: "In the Planner, open the Options menu in the toolbar and choose &ldquo;Show&hellip;&rdquo; &rarr; &ldquo;Weekday Distribution&rdquo; to see how many Mondays, Tuesdays, etc. fall in your selected date range."
 
-  - question: "Can I add a date range to my calendar?"
-    answer: "Yes. In the Planner, open the Options menu in the toolbar and choose &ldquo;Add to Calendar&rdquo; to save your selected date range as an all-day event. Calmetric only adds events you create &mdash; it never reads your existing calendar."
+      - question: "How can I adjust a date range by nights or weeks instead of days?"
+        answer: "In the Planner, open the Options menu in the toolbar and choose nights or weeks from the &ldquo;Iterate by&rdquo; menu."
 
-  - question: "Can I share metrics from the app?"
-    answer: "Yes, you can share the metrics for any given date or date range via text or email using the Share options in the toolbar menu."
+      - question: "Can I see progress counts in weeks instead of days?"
+        answer: "Yes. In the Today tab, pick a custom date and tap the counter to switch between days and weeks. In the Planner, tap the Progress row to do the same."
 
-  - question: "Do I need an account to use Calmetric?"
-    answer: "No, Calmetric does not require an account."
+      - question: "How can I see more detail for a specific time period?"
+        answer: "In the Today tab, tap any chart to open a detailed view with a progress chart, a full breakdown of its metrics, and a share option."
 
-  - question: "Does Calmetric require internet access?"
-    answer: "No, Calmetric works completely offline. Internet access is only needed for app updates through the App Store."
+      - question: "Can I view metrics for a date other than today?"
+        answer: "Yes. Tap the calendar button in the Today tab to pick any date and preview the year’s progress for that day. Tap the revert button or choose today&rsquo;s date to return to the current date."
 
 codifier:
-  - question: "Can Codifier transcribe characters other than letters?"
-    answer: "Yes, Codifier also transcribes numbers, punctuation marks, currency symbols, and spaces. You can turn each of these on or off in Settings, under Transcription."
+  - heading: "General"
+    questions:
+      - question: "Do I need an account to use Codifier?"
+        answer: "No, Codifier does not require an account."
+        
+      - question: "Does Codifier require internet access?"
+        answer: "No, Codifier works completely offline. Internet access is only needed for app updates through the App Store."
 
-  - question: "Why aren’t punctuation marks or spaces showing in my transcription?"
-    answer: "By default, only letters and numbers are transcribed. You can enable punctuation, currency symbols, and spaces in Settings under Transcription."
+      - question: "How can I share my transcriptions?"
+        answer: "You can use the share button to share transcriptions via text or email."
 
-  - question: "Does Codifier transcribe emojis?"
-    answer: "Yes, but emoji transcriptions are only available in English and cannot be saved to favorites."
 
-  - question: "Is there a character limit for transcriptions?"
-    answer: "Yes, you can transcribe up to 160 characters at a time."
+  - heading: "Transcription"
+    questions:
+      - question: "Can Codifier transcribe characters other than letters?"
+        answer: "Yes, Codifier also transcribes numbers, punctuation marks, currency symbols, and spaces. You can turn each of these on or off in Settings, under Transcription."
 
-  - question: "Where are my favorites stored?"
-    answer: "Favorites are stored locally on your device and not shared with any server."
+      - question: "Why aren’t punctuation marks or spaces showing in my transcription?"
+        answer: "By default, only letters and numbers are transcribed. You can enable punctuation, currency symbols, and spaces in Settings under Transcription."
 
-  - question: "How many transcriptions can be saved to favorites?"
-    answer: "You can save up to 10 favorites."
+      - question: "Does Codifier transcribe emojis?"
+        answer: "Yes, but emoji transcriptions are only available in English and cannot be saved to favorites."
 
-  - question: "How can I edit my favorites?"
-    answer: "Open a saved favorite and tap the Edit button in the top right corner."
+      - question: "Is there a character limit for transcriptions?"
+        answer: "Yes, you can transcribe up to 160 characters at a time."
+        
+      - question: "How can I hear how codewords are pronounced?"
+        answer: "Tap the speaker icon next to any codeword in the Alphabets section to hear its pronunciation."
 
-  - question: "How can I hear how codewords are pronounced?"
-    answer: "Tap the speaker icon next to any codeword in the Alphabets section to hear its pronunciation."
+  - heading: "Favorites"
+    questions:
+      - question: "Where are my favorites stored?"
+        answer: "Favorites are stored locally on your device and not shared with any server."
 
-  - question: "How can I share my transcriptions?"
-    answer: "You can use the share button to share transcriptions via text or email."
+      - question: "How many transcriptions can be saved to favorites?"
+        answer: "You can save up to 10 favorites."
 
-  - question: "Do I need an account to use Codifier?"
-    answer: "No, Codifier does not require an account."
-
-  - question: "Does Codifier require internet access?"
-    answer: "No, Codifier works completely offline. Internet access is only needed for app updates through the App Store."
+      - question: "How can I edit my favorites?"
+        answer: "Open a saved favorite and tap the Edit button in the top right corner."
 
 cyclical:
-  - question: "How can I set a renewal to repeat?"
-    answer: "In the renewal&rsquo;s form, set &ldquo;Repeat&rdquo; to &ldquo;Monthly&rdquo; or &ldquo;Yearly.&rdquo; Under &ldquo;End Repeat,&rdquo; choose &ldquo;Never&rdquo; to keep repeating, or &ldquo;After&rdquo; to stop after a set number of renewals."
+  - heading: "General"
+    questions:
+      - question: "Do I need an account to use Cyclical?"
+        answer: "No, Cyclical does not require an account. iCloud sync uses the Apple Account you&rsquo;re already signed in with."
 
-  - question: "What time are reminders sent?"
-    answer: "Reminders are sent at 9 AM in your current time zone, on the day you choose before a renewal&rsquo;s end date."
+      - question: "Does Cyclical require internet access?"
+        answer: "No, Cyclical works offline. Internet access is only needed to sync renewals through iCloud and for app updates through the App Store."
+        
+      - question: "Can I add a renewal to my calendar?"
+        answer: "Yes. Open a renewal, tap &ldquo;Share,&rdquo; and choose &ldquo;Add to Calendar.&rdquo; A recurring renewal is added as a repeating event. Cyclical only adds events you create &mdash; it never reads your existing calendar."
 
-  - question: "Can a renewal have more than one reminder?"
-    answer: "No, each renewal has one reminder. For a repeating renewal, the reminder is sent before each renewal. For more reminders, choose &ldquo;Add to Calendar&rdquo; from the &ldquo;Share&rdquo; menu and set alerts for the event."
 
-  - question: "Why didn&rsquo;t I get a reminder?"
-    answer: "Make sure notifications for Cyclical are turned on in the Settings app under Notifications. Cyclical schedules your soonest reminders and refreshes them daily in the background. If Background App Refresh is off or Low Power Mode is on, open Cyclical from time to time to keep later reminders scheduled."
+  - heading: "Renewals and Reminders"
+    questions:
+      - question: "How can I set a renewal to repeat?"
+        answer: "In the renewal&rsquo;s form, set &ldquo;Repeat&rdquo; to &ldquo;Monthly&rdquo; or &ldquo;Yearly.&rdquo; Under &ldquo;End Repeat,&rdquo; choose &ldquo;Never&rdquo; to keep repeating, or &ldquo;After&rdquo; to stop after a set number of renewals."
 
-  - question: "How does iCloud sync work?"
-    answer: "Cyclical syncs renewals across iPhone and iPad through your private iCloud account. Sign in with the same Apple Account on each device and make sure iCloud is turned on for Cyclical. Otherwise, renewals stay on your device and sync once you sign in."
+      - question: "What time are reminders sent?"
+        answer: "Reminders are sent at 9 AM in your current time zone, on the day you choose before a renewal&rsquo;s end date."
 
-  - question: "Where are my renewals stored?"
-    answer: "Renewals are stored on your device and, with iCloud turned on, in your private iCloud account. We can&rsquo;t access them, and they&rsquo;re never shared with third parties."
+      - question: "Can a renewal have more than one reminder?"
+        answer: "No, each renewal has one reminder. For a repeating renewal, the reminder is sent before each renewal. For more reminders, choose &ldquo;Add to Calendar&rdquo; from the &ldquo;Share&rdquo; menu and set alerts for the event."
 
-  - question: "Is there a limit to how many renewals I can add?"
-    answer: "No, you can add as many renewals as you need."
+      - question: "Why didn&rsquo;t I get a reminder?"
+        answer: "Make sure notifications for Cyclical are turned on in the Settings app under Notifications. Cyclical schedules your soonest reminders and refreshes them daily in the background. If Background App Refresh is off or Low Power Mode is on, open Cyclical from time to time to keep later reminders scheduled."
 
-  - question: "Can I add a renewal to my calendar?"
-    answer: "Yes. Open a renewal, tap &ldquo;Share,&rdquo; and choose &ldquo;Add to Calendar.&rdquo; A recurring renewal is added as a repeating event. Cyclical only adds events you create &mdash; it never reads your existing calendar."
+      - question: "Is there a limit to how many renewals I can add?"
+        answer: "No, you can add as many renewals as you need."
 
-  - question: "Do I need an account to use Cyclical?"
-    answer: "No, Cyclical does not require an account. iCloud sync uses the Apple Account you&rsquo;re already signed in with."
-
-  - question: "Does Cyclical require internet access?"
-    answer: "No, Cyclical works offline. Internet access is only needed to sync renewals through iCloud and for app updates through the App Store."
+  - heading: "Sync and Storage"
+    questions:
+      - question: "Where are my renewals stored?"
+        answer: "Renewals are stored on your device and, with iCloud turned on, in your private iCloud account. We can&rsquo;t access them, and they&rsquo;re never shared with third parties."
+        
+      - question: "How does iCloud sync work?"
+        answer: "Cyclical syncs renewals across iPhone and iPad through your private iCloud account. Sign in with the same Apple Account on each device and make sure iCloud is turned on for Cyclical. Otherwise, renewals stay on your device and sync once you sign in."
