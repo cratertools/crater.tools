@@ -7,9 +7,6 @@ conversions:
       - question: "Does Conversions require internet access?"
         answer: "No, Conversions works completely offline. Internet access is only needed for app updates through the App Store."
 
-      - question: "How can I share my conversions?"
-        answer: "You can share your conversions via text or email using the Share options in the toolbar menu."
-        
   - heading: "Numbers and Precision"
     questions:
       - question: "Is there a digit limit?"
@@ -38,6 +35,11 @@ conversions:
       - question: "How many conversions can be saved?"
         answer: "You can save up to 25 favorites. History holds your 100 most recent conversions, and once it&rsquo;s full the oldest entries get replaced with new ones. Favorites are exempt and don&rsquo;t count toward the History limit."
 
+  - heading: "Sharing"
+    questions:
+      - question: "How can I share my conversions?"
+        answer: "You can share your conversions via text or email using the Share options in the toolbar menu."
+
 calmetric:
   - heading: "General"
     questions:
@@ -46,13 +48,6 @@ calmetric:
 
       - question: "Does Calmetric require internet access?"
         answer: "No, Calmetric works completely offline. Internet access is only needed for app updates through the App Store."
-        
-      - question: "Can I add a date range to my calendar?"
-        answer: "Yes. In the Planner, open the Options menu in the toolbar and choose &ldquo;Add to Calendar&rdquo; to save your selected date range as an all-day event. Calmetric only adds events you create &mdash; it never reads your existing calendar."
-
-      - question: "Can I share metrics from the app?"
-        answer: "Yes, you can share the metrics for any given date or date range via text or email using the Share options in the toolbar menu."
-
 
   - heading: "How Counting Works"
     questions:
@@ -82,6 +77,14 @@ calmetric:
       - question: "Can I view metrics for a date other than today?"
         answer: "Yes. Tap the calendar button in the Today tab to pick any date and preview the year’s progress for that day. Tap the revert button or choose today&rsquo;s date to return to the current date."
 
+  - heading: "Sharing and Calendar"
+    questions:
+      - question: "Can I add a date range to my calendar?"
+        answer: "Yes. In the Planner, open the Options menu in the toolbar and choose &ldquo;Add to Calendar&rdquo; to save your selected date range as an all-day event. Calmetric only adds events you create &mdash; it never reads your existing calendar."
+
+      - question: "Can I share metrics from the app?"
+        answer: "Yes, you can share the metrics for any given date or date range via text or email using the Share options in the toolbar menu."
+
 codifier:
   - heading: "General"
     questions:
@@ -90,10 +93,6 @@ codifier:
         
       - question: "Does Codifier require internet access?"
         answer: "No, Codifier works completely offline. Internet access is only needed for app updates through the App Store."
-
-      - question: "How can I share my transcriptions?"
-        answer: "You can use the share button to share transcriptions via text or email."
-
 
   - heading: "Transcription"
     questions:
@@ -123,6 +122,11 @@ codifier:
       - question: "How can I edit my favorites?"
         answer: "Open a saved favorite and tap the Edit button in the top right corner."
 
+  - heading: "Sharing"
+    questions:
+      - question: "How can I share my transcriptions?"
+        answer: "You can use the share button to share transcriptions via text or email."
+
 cyclical:
   - heading: "General"
     questions:
@@ -131,10 +135,6 @@ cyclical:
 
       - question: "Does Cyclical require internet access?"
         answer: "No, Cyclical works offline. Internet access is only needed to sync renewals through iCloud and for app updates through the App Store."
-        
-      - question: "Can I add a renewal to my calendar?"
-        answer: "Yes. Open a renewal, tap &ldquo;Share,&rdquo; and choose &ldquo;Add to Calendar.&rdquo; A recurring renewal is added as a repeating event. Cyclical only adds events you create &mdash; it never reads your existing calendar."
-
 
   - heading: "Renewals and Reminders"
     questions:
@@ -160,3 +160,8 @@ cyclical:
         
       - question: "How does iCloud sync work?"
         answer: "Cyclical syncs renewals across iPhone and iPad through your private iCloud account. Sign in with the same Apple Account on each device and make sure iCloud is turned on for Cyclical. Otherwise, renewals stay on your device and sync once you sign in."
+
+  - heading: "Sharing and Calendar"
+    questions:
+      - question: "Can I add a renewal to my calendar?"
+        answer: "Yes. Open a renewal, tap &ldquo;Share,&rdquo; and choose &ldquo;Add to Calendar.&rdquo; A recurring renewal is added as a repeating event. Cyclical only adds events you create &mdash; it never reads your existing calendar."
