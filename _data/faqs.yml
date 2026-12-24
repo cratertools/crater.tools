@@ -80,7 +80,7 @@ calmetric:
   - heading: "Sharing and Calendar"
     questions:
       - question: "Can I add a date range to my calendar?"
-        answer: "Yes. In the Planner, open the Options menu in the toolbar and choose &ldquo;Add to Calendar&rdquo; to save your selected date range as an all-day event. Calmetric only adds events you create &mdash; it never reads your existing calendar."
+        answer: "Yes. In the Planner, open the Options menu in the toolbar and choose &ldquo;Add to Calendar&rdquo; to save your selected date range as an all-day event. Calmetric only adds events you create and never reads your existing calendar."
 
       - question: "Can I share metrics from the app?"
         answer: "Yes, you can share the metrics for any given date or date range via text or email using the Share options in the toolbar menu."
@@ -164,4 +164,4 @@ cyclical:
   - heading: "Sharing and Calendar"
     questions:
       - question: "Can I add a renewal to my calendar?"
-        answer: "Yes. Open a renewal, tap &ldquo;Share,&rdquo; and choose &ldquo;Add to Calendar.&rdquo; A recurring renewal is added as a repeating event. Cyclical only adds events you create &mdash; it never reads your existing calendar."
+        answer: "Yes. Open a renewal, tap &ldquo;Share,&rdquo; and choose &ldquo;Add to Calendar.&rdquo; A recurring renewal is added as a repeating event. Cyclical only adds events you create and never reads your existing calendar."
