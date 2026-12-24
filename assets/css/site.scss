@@ -19,16 +19,9 @@
     display: none;
 }
 
-.faq-chevron {
-    transition: transform 0.25s ease;
-
-    .faq-item[open] & {
-        transform: rotate(180deg);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        transition: none;
-    }
+.faq-item[open] .faq-icon-closed,
+.faq-item:not([open]) .faq-icon-open {
+    display: none;
 }
 
 .support-app-card {
