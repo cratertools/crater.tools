@@ -3,11 +3,12 @@
         <h3 class="fs-5 fw-semibold {% if forloop.first %}pt-4{% else %}pt-5{% endif %}">{{ group.heading }}</h3>
         {% for faq in group.questions %}
             <details class="faq-item" name="faq">
-                <summary class="faq-question d-flex align-items-center justify-content-between gap-4 py-4">
+                <summary class="faq-question d-flex align-items-start gap-2 py-4">
+                    <i class="ph-bold ph-plus faq-icon-closed flex-shrink-0 lh-sm text-body-secondary" aria-hidden="true"></i>
+                    <i class="ph-bold ph-minus faq-icon-open flex-shrink-0 lh-sm text-body-secondary" aria-hidden="true"></i>
                     <h4 class="fs-6 fw-semibold mb-0">{{ faq.question }}</h4>
-                    <i class="ph-bold ph-caret-down faq-chevron flex-shrink-0 text-body-secondary" aria-hidden="true"></i>
                 </summary>
-                <p class="col-lg-9 text-body-secondary mb-0 pb-4 pe-5">{{ faq.answer }}</p>
+                <p class="col-lg-9 text-body-secondary mb-0 pb-4 ps-4">{{ faq.answer }}</p>
             </details>
         {% endfor %}
     {% endfor %}
