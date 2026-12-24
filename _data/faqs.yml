@@ -23,8 +23,11 @@ conversions:
   - question: "How many conversions can be saved?"
     answer: "You can save up to 25 favorites. History holds your 100 most recent conversions, and once it&rsquo;s full the oldest entries get replaced with new ones. Favorites are exempt and don&rsquo;t count toward the History limit."
 
-  - question: "Can I share my conversions?"
-    answer: "Yes, you can share your conversions via text or email using the Share options in the toolbar menu."
+  - question: "How can I share my conversions?"
+    answer: "You can share your conversions via text or email using the Share options in the toolbar menu."
+
+  - question: "Do I need an account to use Conversions?"
+    answer: "No, Conversions does not require an account."
 
   - question: "Does Conversions require internet access?"
     answer: "No, Conversions works completely offline. Internet access is only needed for app updates through the App Store."
@@ -91,8 +94,11 @@ codifier:
   - question: "How can I hear how codewords are pronounced?"
     answer: "Tap the speaker icon next to any codeword in the Alphabets section to hear its pronunciation."
 
-  - question: "Can I share my transcriptions?"
-    answer: "Yes, you can use the share button to share transcriptions via text or email."
+  - question: "How can I share my transcriptions?"
+    answer: "You can use the share button to share transcriptions via text or email."
+
+  - question: "Do I need an account to use Codifier?"
+    answer: "No, Codifier does not require an account."
 
   - question: "Does Codifier require internet access?"
     answer: "No, Codifier works completely offline. Internet access is only needed for app updates through the App Store."
