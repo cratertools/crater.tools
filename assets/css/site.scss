@@ -15,7 +15,7 @@
 }
 
 // Hides the default disclosure triangle in older Safari versions.
-.faq-question::-webkit-details-marker {
+.faq-toggle::-webkit-details-marker {
     display: none;
 }
 
