@@ -19,6 +19,17 @@
     display: none;
 }
 
+.faq-toggle {
+    > i {
+        color: var(--bs-secondary-color);
+        transition: color 0.15s ease;
+    }
+
+    &:hover > i {
+        color: var(--bs-emphasis-color);
+    }
+}
+
 .faq-item[open] .faq-icon-closed,
 .faq-item:not([open]) .faq-icon-open {
     display: none;

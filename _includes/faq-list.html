@@ -4,8 +4,8 @@
         {% for faq in group.questions %}
             <details class="faq-item" name="faq">
                 <summary class="faq-toggle d-flex align-items-start gap-2 py-4">
-                    <i class="ph-bold ph-plus faq-icon-closed flex-shrink-0 lh-sm text-body-secondary" aria-hidden="true"></i>
-                    <i class="ph-bold ph-minus faq-icon-open flex-shrink-0 lh-sm text-body-secondary" aria-hidden="true"></i>
+                    <i class="ph-bold ph-plus faq-icon-closed flex-shrink-0 lh-sm" aria-hidden="true"></i>
+                    <i class="ph-bold ph-minus faq-icon-open flex-shrink-0 lh-sm" aria-hidden="true"></i>
                     <h4 class="fs-6 fw-semibold mb-0">{{ faq.question }}</h4>
                 </summary>
                 <p class="col-lg-9 text-body-secondary mb-0 pb-4 ps-4">{{ faq.answer }}</p>
