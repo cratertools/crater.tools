@@ -95,8 +95,8 @@ codifier:
     name: "Codifier"
     app_store_id: "6737922796"
     app_store_url: "https://apps.apple.com/app/id6737922796"
-    tagline: "Spell out important details using codewords."
-    description: "Codifier helps you accurately spell out important information using codewords. Choose from a range of spelling alphabets, save your favorites for quick access, and hear the correct pronunciation for each codeword."
+    tagline: "Spell out important details using code words."
+    description: "Codifier helps you accurately spell out important information using code words. Choose from a range of spelling alphabets, save your favorites for quick access, and hear the correct pronunciation for each code word."
     info:
         platform: "iOS"
         price: "Free"

@@ -108,8 +108,8 @@ codifier:
       - question: "Is there a character limit for transcriptions?"
         answer: "Yes, you can transcribe up to 160 characters at a time."
         
-      - question: "How can I hear how codewords are pronounced?"
-        answer: "Tap the speaker icon next to any codeword in the Alphabets section to hear its pronunciation."
+      - question: "How can I hear how code words are pronounced?"
+        answer: "Tap the speaker icon next to any code word in the Alphabets section to hear its pronunciation."
 
   - heading: "Favorites"
     questions:

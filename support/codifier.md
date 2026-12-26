@@ -9,7 +9,7 @@ privacy: "Codifier does not track or store your data on remote servers. All tran
 
 1. In the **Transcribe** tab, choose a **Spelling Alphabet**, such as ICAO / NATO.
 2. Type a name, booking code, or anything else, up to 160 characters long.
-3. Read out the codewords that appear below.
+3. Read out the code words that appear below.
 
 ### Choose What to Transcribe
 
@@ -21,4 +21,4 @@ Letters are always included, and numbers are on by default.
 ### Hear Pronunciations
 
 1. In the **Alphabets** tab, choose an alphabet.
-2. Tap the speaker icon next to a codeword to hear its pronunciation.
+2. Tap the speaker icon next to a code word to hear its pronunciation.
