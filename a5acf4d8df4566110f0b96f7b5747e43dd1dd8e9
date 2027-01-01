@@ -1,0 +1,5 @@
+Author and committer email addresses from this point backward (to repository start) were standardized on 2027-01-01 to use the GitHub noreply address.
+
+Replaced a personal email address and addresses generated automatically from the computer's hostname. Commit messages, dates, and file contents were not changed.
+
+All commit SHAs from the beginning of the repository to 2026-12-27 were changed as a result of this rewrite.
